@@ -1,0 +1,15 @@
+# Local environment / caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.hf-cache/
+.playwright/
+.env
+
+# Local submission archives (the repository itself is the submission)
+submission/
+
+# Scratch/test output
+data/coco_test/
