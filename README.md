@@ -12,17 +12,17 @@ The pipeline collects a licensed image dataset with **Playwright**, auto-labels 
 
 | Metric | Value |
 |---|---|
-| Images scraped | **170** |
-| Images with Grounding DINO detections | **168** |
-| COCO bounding boxes | **283** |
+| Images scraped | **112** |
+| Images with Grounding DINO detections | **112** |
+| COCO bounding boxes | **183** |
 | Annotation categories | 1 (`robotic arm`) |
 | Detector parameters | **3,105,445** (random init) |
 | Input resolution / grid | 256 x 256 / 32 x 32 |
-| Validation loss at selected checkpoint | **4.961** |
-| Best validation mAP@0.5 | **0.186** |
-| Held-out test mAP@0.5 | **0.117** |
-| Held-out test recall / precision @ score 0.05 | **0.731 / 0.019** |
-| RAG documents indexed | **202** |
+| Validation loss at selected checkpoint | **5.2722** |
+| Best validation mAP@0.5 | **0.0996** |
+| Held-out test mAP@0.5 | **0.0058** |
+| Held-out test recall / precision @ score 0.05 | **0.2222 / 0.0059** |
+| RAG documents indexed | **136** |
 | Auditor tools | 6 |
 
 ![Annotated samples](artifacts/annotations_preview.jpg)
